@@ -238,6 +238,28 @@ h1, h2, h3 { font-family: "Space Grotesk", "DM Sans", sans-serif; }
 .practice-links { display: grid; gap: 5px; margin-top: 11px; padding-top: 10px; border-top: 1px solid var(--border); }
 .links-heading { color: var(--muted-strong); font-size: 10px; font-weight: 700; }
 .empty-links { color: var(--muted); font-size: 9px; font-style: italic; }
+.practice-link {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 7px;
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: color 170ms ease, text-decoration-color 170ms ease;
+}
+.practice-link:hover {
+  color: var(--purple);
+  text-decoration-color: currentColor;
+}
+.practice-link:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
 .card-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 15px; }
 .action-button { display: inline-flex; min-height: 31px; align-items: center; justify-content: center; gap: 7px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; color: var(--muted-strong); font-size: 9px; transition: background 170ms ease, border-color 170ms ease, transform 170ms ease; }
 .action-button:hover { transform: translateY(-2px); border-color: var(--purple); }
